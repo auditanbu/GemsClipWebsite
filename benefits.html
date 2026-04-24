@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Benefits &amp; Savings Guide — ESI, PF, GST &amp; Income Tax | Gems Clip Audit Services</title>
+  <meta name="description" content="Complete guide to ESI, PF, GST, and Income Tax benefits for employees and businesses. Understand deductions, schemes, and savings." />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>(function(){var t=localStorage.getItem("gcTheme")||"light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    .benefits-hero {
+      background: linear-gradient(135deg, #fff0f7 0%, #fce8f3 50%, #e0f4fd 100%);
+      padding: 60px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .benefits-hero h1 { font-weight: 900; letter-spacing: -.02em; }
+
+    .benefits-tabs {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 48px;
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 0;
+    }
+    .tab-btn {
+      padding: 12px 28px;
+      font-size: 1rem;
+      font-weight: 700;
+      border: none;
+      background: none;
+      cursor: pointer;
+      color: var(--muted);
+      border-bottom: 3px solid transparent;
+      margin-bottom: -2px;
+      transition: all .2s;
+      border-radius: 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tab-btn:hover { color: var(--brand); }
+    .tab-btn.active { color: var(--brand); border-bottom-color: var(--brand); }
+
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+
+    /* Scheme intro banner */
+    .scheme-banner {
+      border-radius: 16px;
+      padding: 32px 36px;
+      margin-bottom: 40px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+    .scheme-banner.pink  { background: linear-gradient(135deg, #fff0f7, #fce8f3); border: 1.5px solid #f9c0da; }
+    .scheme-banner.blue  { background: linear-gradient(135deg, #e0f4fd, #f0f9ff); border: 1.5px solid #bae6fd; }
+    .scheme-banner h2    { font-size: 1.5rem; font-weight: 900; letter-spacing: -.01em; margin-bottom: 8px; }
+    .scheme-banner p     { font-size: .9625rem; max-width: 560px; }
+    .scheme-badge {
+      background: white;
+      border-radius: 14px;
+      padding: 16px 24px;
+      text-align: center;
+      min-width: 140px;
+      box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    }
+    .scheme-badge .big { font-size: 1.75rem; font-weight: 900; color: var(--brand); }
+    .scheme-badge .sm  { font-size: .8rem; color: var(--muted); margin-top: 4px; }
+    .scheme-badge.blue .big { color: var(--accent); }
+
+    /* Benefit cards grid */
+    .benefit-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    .benefit-card {
+      background: white;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      transition: all .2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .benefit-card::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--brand), var(--accent));
+      opacity: 0;
+      transition: opacity .2s;
+    }
+    .benefit-card:hover { box-shadow: 0 8px 28px rgba(232,64,140,.12); transform: translateY(-2px); }
+    .benefit-card:hover::after { opacity: 1; }
+    .benefit-icon {
+      width: 52px; height: 52px;
+      border-radius: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+    .benefit-icon.pink { background: #fff0f7; }
+    .benefit-icon.blue { background: #e0f4fd; }
+    .benefit-card h3 { font-size: 1.05rem; font-weight: 800; margin-bottom: 10px; }
+    .benefit-card p  { font-size: .9rem; line-height: 1.65; }
+    .benefit-highlight {
+      display: inline-block;
+      background: #fff0f7;
+      color: var(--brand);
+      border: 1px solid #f9c0da;
+      padding: 3px 10px;
+      border-radius: 100px;
+      font-size: .8rem;
+      font-weight: 700;
+      margin-top: 12px;
+    }
+    .benefit-highlight.blue { background: #e0f4fd; color: var(--accent); border-color: #bae6fd; }
+
+    /* Eligibility table */
+    .eligibility-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      margin-bottom: 40px;
+    }
+    .eligibility-box h3 { font-size: 1.125rem; font-weight: 800; margin-bottom: 20px; }
+    .eligibility-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .elig-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: white;
+      border-radius: 10px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+    .elig-dot {
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: .8rem;
+      font-weight: 800;
+      color: white;
+    }
+    .elig-dot.pink { background: var(--brand); }
+    .elig-dot.blue { background: var(--accent); }
+    .elig-item h4 { font-size: .9rem; margin-bottom: 2px; }
+    .elig-item p  { font-size: .8125rem; }
+
+    /* Contribution table */
+    .contrib-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 40px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.06);
+    }
+    .contrib-table th {
+      background: var(--brand);
+      color: white;
+      padding: 14px 18px;
+      text-align: left;
+      font-size: .875rem;
+      font-weight: 700;
+    }
+    .contrib-table th.blue-head { background: var(--accent); }
+    .contrib-table td {
+      padding: 12px 18px;
+      font-size: .9rem;
+      border-bottom: 1px solid var(--border);
+      background: white;
+    }
+    .contrib-table tr:last-child td { border-bottom: none; }
+    .contrib-table tr:nth-child(even) td { background: var(--surface); }
+    .contrib-table td:first-child { font-weight: 600; color: var(--text); }
+
+    /* Claim process steps */
+    .claim-steps {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+    .claim-step {
+      background: white;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 18px;
+      text-align: center;
+      position: relative;
+    }
+    .claim-step::after {
+      content: '→';
+      position: absolute;
+      right: -13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--brand);
+      font-size: 1.25rem;
+      font-weight: 700;
+      z-index: 1;
+    }
+    .claim-step:last-child::after { display: none; }
+    .step-num {
+      width: 36px; height: 36px;
+      background: var(--brand);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: .9rem;
+      margin: 0 auto 12px;
+    }
+    .step-num.blue { background: var(--accent); }
+    .claim-step h4 { font-size: .9rem; margin-bottom: 6px; }
+    .claim-step p  { font-size: .8rem; }
+
+    @media (max-width: 1024px) {
+      .benefit-cards { grid-template-columns: repeat(2, 1fr); }
+      .claim-steps   { grid-template-columns: repeat(2, 1fr); }
+      .claim-step::after { display: none; }
+    }
+    @media (max-width: 768px) {
+      .scheme-banner { grid-template-columns: 1fr; }
+      .scheme-badge  { display: none; }
+      .benefit-cards { grid-template-columns: 1fr; }
+      .eligibility-grid { grid-template-columns: 1fr; }
+      .claim-steps   { grid-template-columns: 1fr 1fr; }
+      .benefits-tabs { overflow-x: auto; white-space: nowrap; }
+      .tab-btn { padding: 10px 18px; font-size: .9rem; }
+    }
+    @media (max-width: 480px) {
+      .claim-steps { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand" style="display:flex;align-items:center;gap:12px;text-decoration:none;">
+        <img src="assets/logo.png" alt="Gems Clip Logo" style="height:52px;width:auto;object-fit:contain;" />
+        <span class="nav-brand-name">Gems Clip<span class="nav-brand-sub"> Audit Services</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="benefits.html">Benefits</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm nav-cta">Contact Us</a></li>
+      </ul>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun"  width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="benefits.html">Benefits</a>
+  <a href="login.html">Login</a>
+  <a href="contact.html">Contact Us</a>
+</div>
+
+<!-- Page Header -->
+<section class="benefits-hero">
+  <div class="container">
+    <ul class="breadcrumb">
+      <li><a href="index.html">Home</a></li>
+      <li>Benefits &amp; Savings Guide</li>
+    </ul>
+    <h1>Benefits &amp; Savings Guide</h1>
+    <p style="color:var(--muted);font-size:1.0625rem;margin-top:10px;max-width:600px;">Everything you need to know about ESI, PF, GST, and Income Tax benefits.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- Tabs -->
+    <div class="benefits-tabs">
+      <button class="tab-btn active" onclick="switchTab('esi')" id="tab-esi">
+        <svg width="18" height="18" viewBox="0 0 32 32" fill="none"><path d="M16 3L4 9v8c0 8 5.5 15 12 17 6.5-2 12-9 12-17V9z" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><rect x="14" y="11" width="4" height="10" rx="1.5" fill="#e8408c"/><rect x="11" y="14" width="10" height="4" rx="1.5" fill="#e8408c"/></svg>
+        ESI Benefits
+      </button>
+      <button class="tab-btn" onclick="switchTab('pf')" id="tab-pf">
+        <svg width="18" height="18" viewBox="0 0 32 32" fill="none"><rect x="5" y="8" width="22" height="18" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><circle cx="16" cy="17" r="4" stroke="#4db8e8" stroke-width="2"/><circle cx="16" cy="17" r="1.5" fill="#4db8e8"/></svg>
+        PF Benefits
+      </button>
+      <button class="tab-btn" onclick="switchTab('gst')" id="tab-gst">
+        <svg width="18" height="18" viewBox="0 0 32 32" fill="none"><path d="M10 4h12l6 6v20H4V4z" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M22 4v6h6" stroke="#e8408c" stroke-width="2" stroke-linejoin="round"/><line x1="8" y1="16" x2="24" y2="16" stroke="#e8408c" stroke-width="1.5" stroke-linecap="round"/><line x1="8" y1="20" x2="24" y2="20" stroke="#e8408c" stroke-width="1.5" stroke-linecap="round"/></svg>
+        GST Benefits
+      </button>
+      <button class="tab-btn" onclick="switchTab('it')" id="tab-it">
+        <svg width="18" height="18" viewBox="0 0 32 32" fill="none"><rect x="4" y="8" width="24" height="18" rx="3" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M10 16l4 4 8-8" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Income Tax Benefits
+      </button>
+    </div>
+
+    <!-- ===== ESI BENEFITS TAB ===== -->
+    <div class="tab-content active" id="content-esi">
+
+      <div class="scheme-banner pink" id="esi-benefits">
+        <div>
+          <h2>ESI — Employee State Insurance Scheme</h2>
+          <p>Administered by ESIC (Employees' State Insurance Corporation), this scheme provides comprehensive social security and health insurance coverage to employees earning up to <strong>₹21,000/month</strong> (₹25,000 for persons with disability). Employers contribute <strong>3.25%</strong> and employees contribute <strong>0.75%</strong> of gross wages.</p>
+        </div>
+        <div class="scheme-badge">
+          <div class="big">9</div>
+          <div class="sm">Types of ESI Benefits Available</div>
+        </div>
+      </div>
+
+      <!-- ESI Benefit Cards -->
+      <div class="benefit-cards">
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="4" y="10" width="32" height="24" rx="4" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M12 18h16M20 14v8" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><rect x="8" y="6" width="8" height="6" rx="2" stroke="#e8408c" stroke-width="1.5"/><rect x="24" y="6" width="8" height="6" rx="2" stroke="#e8408c" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Medical Benefit</h3>
+          <p>Full medical care from day one of insurance for the insured person and their entire family — including outpatient, inpatient, specialist, surgery, medicines and diagnostic tests at ESIC hospitals and dispensaries.</p>
+          <span class="benefit-highlight">Insured Person + Family</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 4C12 4 6 10 6 18s6 14 14 14 14-6 14-14S28 4 20 4z" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M20 14v6l4 2" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Sickness Benefit</h3>
+          <p>Cash payment at <strong>70% of average daily wages</strong> for up to <strong>91 days per year</strong> during medically certified sickness. Requires a minimum of 78 days contribution in the preceding two contribution periods.</p>
+          <span class="benefit-highlight">70% of Wages · 91 Days/Year</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="12" r="6" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M8 34c0-7 5.4-12 12-12s12 5 12 12" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><path d="M16 26l2 4 4-6" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Maternity Benefit</h3>
+          <p>Full wages (100%) for <strong>26 weeks</strong> for confinement/delivery, <strong>6 weeks</strong> for miscarriage, and <strong>12 weeks</strong> for adoption of a child below 3 months. Requires 70 days contribution in preceding two periods.</p>
+          <span class="benefit-highlight">100% Wages · 26 Weeks</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M10 30c0-5 4.5-9 10-9s10 4 10 9" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="14" r="5" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M28 20l4 4M30 24l-2-2" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Disablement Benefit</h3>
+          <p><strong>Temporary Disablement:</strong> 90% of wages as long as disability continues. <strong>Permanent Disablement:</strong> Monthly pension based on degree of disablement assessed by a medical board, payable for life.</p>
+          <span class="benefit-highlight">Temp: 90% Wages · Perm: Life Pension</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="14" cy="12" r="5" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><circle cx="26" cy="12" r="5" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M4 32c0-5 4.5-9 10-9M22 23c5.5 0 10 4 10 9" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Dependants' Benefit</h3>
+          <p>Monthly pension payable to dependants (spouse, children, parents) if an insured employee dies due to an <strong>employment injury or occupational disease</strong>. Equivalent to <strong>90% of the daily wage</strong> distributed among eligible dependants.</p>
+          <span class="benefit-highlight">90% of Wages to Family</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="6" y="18" width="28" height="16" rx="3" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M14 18v-4a6 6 0 0 1 12 0v4" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="26" r="3" fill="#e8408c"/></svg>
+          </div>
+          <h3>Extended Sickness Benefit</h3>
+          <p>For certain long-term diseases (like TB, cancer, psychiatric disorders — 34 listed diseases), the sickness benefit is extended for up to <strong>2 years</strong> at <strong>80% of wages</strong>. Requires 2 years of insurable employment.</p>
+          <span class="benefit-highlight">80% Wages · Up to 2 Years</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M8 32l4-8 6 4 4-10 6 6 4-6" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="14" r="6" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/></svg>
+          </div>
+          <h3>Enhanced Sickness Benefit</h3>
+          <p>For insured persons undergoing <strong>family planning sterilisation operations</strong> — full wages (100%) for <strong>14 days for males</strong> and <strong>21 days for females</strong> (tubectomy).</p>
+          <span class="benefit-highlight">100% Wages · 14–21 Days</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 6L6 12v10c0 9 6.5 17 14 19 7.5-2 14-10 14-19V12z" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M13 20l5 5 9-10" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Funeral Expenses</h3>
+          <p>A lump-sum amount of <strong>₹15,000</strong> is paid to the eldest surviving member of the family or the person who actually incurred the funeral expenses when an insured person passes away.</p>
+          <span class="benefit-highlight">₹15,000 Lump Sum</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="8" y="8" width="24" height="24" rx="4" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M14 20h12M14 14h12M14 26h8" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Rehabilitation Allowance</h3>
+          <p>Provided to permanently disabled insured persons to help them undergo <strong>vocational rehabilitation</strong> at government-run rehabilitation centres. A daily allowance equal to the temporary disablement rate is paid during the rehabilitation period.</p>
+          <span class="benefit-highlight">Vocational Rehabilitation Support</span>
+        </div>
+
+      </div>
+
+      <!-- ESI Contribution Table -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:16px;">ESI Contribution Rates</h3>
+      <table class="contrib-table">
+        <thead>
+          <tr>
+            <th>Contributor</th>
+            <th>Rate of Contribution</th>
+            <th>Basis</th>
+            <th>Applicability</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Employer</td><td>3.25% of gross wages</td><td>Monthly gross salary</td><td>All covered employees</td></tr>
+          <tr><td>Employee</td><td>0.75% of gross wages</td><td>Monthly gross salary</td><td>Employees earning &gt; ₹176/day</td></tr>
+          <tr><td>Employee (wage ≤ ₹176/day)</td><td>NIL</td><td>—</td><td>Exempt from employee contribution</td></tr>
+          <tr><td>State Government</td><td>1/8th of total expenditure on medical benefit</td><td>Medical benefit cost</td><td>As per ESIC Act</td></tr>
+        </tbody>
+      </table>
+
+      <!-- ESI Eligibility -->
+      <div class="eligibility-box">
+        <h3>Who Is Eligible for ESI Coverage?</h3>
+        <div class="eligibility-grid">
+          <div class="elig-item">
+            <span class="elig-dot pink">₹</span>
+            <div><h4>Salary Limit</h4><p>Employees earning up to ₹21,000/month (₹25,000 for persons with disability)</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot pink">🏭</span>
+            <div><h4>Covered Establishments</h4><p>Factories, shops, hotels, restaurants, cinemas, road transport, educational/medical institutions with 10+ employees</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot pink">📅</span>
+            <div><h4>Contribution Period</h4><p>April 1 to September 30 (Period I) and October 1 to March 31 (Period II). Benefits payable in corresponding benefit periods.</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot pink">👨‍👩‍👧</span>
+            <div><h4>Family Coverage</h4><p>Medical benefit extends to spouse, dependent children below 25 years, and dependent parents living with the insured person</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ESI Claim Process -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:20px;">How to Claim ESI Benefits</h3>
+      <div class="claim-steps">
+        <div class="claim-step">
+          <div class="step-num">1</div>
+          <h4>Get IP Number</h4>
+          <p>Your employer registers you on the ESIC portal and you receive an Insurance Number (IP Number)</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num">2</div>
+          <h4>ESIC Card</h4>
+          <p>Download your ESI card from esic.in using your IP number and Aadhaar</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num">3</div>
+          <h4>Visit ESIC Facility</h4>
+          <p>Attend designated ESIC dispensary or empanelled hospital with your ESI card</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num">4</div>
+          <h4>Submit Claim</h4>
+          <p>For cash benefits, submit the claim form with medical certificate to the ESIC branch office</p>
+        </div>
+      </div>
+
+      <div style="background:linear-gradient(135deg,#fff0f7,#e0f4fd);border:1.5px solid #f9c0da;border-radius:16px;padding:32px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:8px;">
+        <div>
+          <h3 style="font-size:1.25rem;font-weight:900;margin-bottom:6px;">Need Help with Compliance &amp; Tax Planning?</h3>
+          <p style="font-size:.9375rem;">Our team handles ESI, PF, GST, and Income Tax compliance — registration, filings, and expert advice.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary" style="white-space:nowrap;">Get in Touch →</a>
+      </div>
+
+    </div><!-- end ESI tab -->
+
+
+    <!-- ===== PF BENEFITS TAB ===== -->
+    <div class="tab-content" id="content-pf">
+
+      <div class="scheme-banner blue" id="pf-benefits">
+        <div>
+          <h2>PF — Employees' Provident Fund Scheme</h2>
+          <p>Managed by EPFO (Employees' Provident Fund Organisation), the PF scheme provides retirement savings, pension, and insurance cover to employees. Both employer and employee contribute <strong>12% of basic wage + DA</strong> each month. The scheme is mandatory for establishments with 20+ employees.</p>
+        </div>
+        <div class="scheme-badge blue">
+          <div class="big">4</div>
+          <div class="sm">PF Benefit Schemes Available</div>
+        </div>
+      </div>
+
+      <!-- PF Benefit Cards -->
+      <div class="benefit-cards">
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="22" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M12 34h16" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><path d="M14 22l3 3 9-9" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Provident Fund — Retirement Corpus (EPF)</h3>
+          <p>The primary PF benefit — an accumulated retirement fund comprising employee's 12% contribution + employer's 3.67% (of 12%) + interest declared by EPFO every year. The entire corpus is payable on retirement at age 58, or earlier under specific conditions.</p>
+          <span class="benefit-highlight blue">Tax-Free on Retirement after 5 Years</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="4" y="14" width="32" height="20" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M10 22h6M10 28h4" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><circle cx="28" cy="22" r="4" stroke="#4db8e8" stroke-width="2" fill="white"/><path d="M28 19v3l2 1" stroke="#4db8e8" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Employee Pension Scheme (EPS-95)</h3>
+          <p>Out of the employer's 12% contribution, <strong>8.33%</strong> goes to the Employee Pension Scheme (capped at ₹1,250/month). After <strong>10 years of service</strong>, employees are entitled to a monthly pension. The pension amount is calculated as <strong>(Pensionable Salary × Service) ÷ 70</strong>.</p>
+          <span class="benefit-highlight blue">Monthly Pension for Life · Min 10 Years</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 4L6 10v10c0 10 6.5 18.5 14 21 7.5-2.5 14-11 14-21V10z" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M13 20l5 5 9-10" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>EDLI — Life Insurance Cover</h3>
+          <p>Every EPF member is automatically covered under the <strong>Employees' Deposit Linked Insurance (EDLI)</strong> scheme. In the event of the member's death while in service, the nominee receives an insurance benefit of up to <strong>₹7,00,000</strong>. No separate premium is paid by the employee.</p>
+          <span class="benefit-highlight blue">Up to ₹7,00,000 · Free for Employees</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="8" y="6" width="24" height="28" rx="3" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><line x1="13" y1="14" x2="27" y2="14" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="20" x2="27" y2="20" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="26" x2="20" y2="26" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Partial Withdrawal &amp; Advances</h3>
+          <p>Employees can make partial withdrawals for specific purposes: <strong>housing</strong> (up to 90% after 5 years), <strong>medical treatment</strong> (up to 6 months' wages), <strong>marriage/education</strong> (up to 50% after 7 years), <strong>natural calamity</strong>, and more.</p>
+          <span class="benefit-highlight blue">Multiple Withdrawal Provisions</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M14 20h12M20 14v12" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Tax Benefits under Section 80C</h3>
+          <p>Employee's contribution to EPF qualifies for deduction under <strong>Section 80C</strong> of the Income Tax Act (up to ₹1.5 lakh per year). Employer's contribution is also tax-free in the hands of the employee. Interest earned and maturity amount after 5 years is fully <strong>exempt from tax</strong>.</p>
+          <span class="benefit-highlight blue">80C Deduction + Tax-Free Maturity</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M10 30l4-8 6 4 6-10 6 6" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="8" width="28" height="22" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/></svg>
+          </div>
+          <h3>Pension on Disability / Early Exit</h3>
+          <p>If an EPF member becomes permanently and totally incapacitated before completing 10 years of service, a <strong>disability pension</strong> is payable for life. Reduced pension (early pension) is available from age <strong>50 onwards</strong> for members with 10+ years of service.</p>
+          <span class="benefit-highlight blue">Early Pension from Age 50</span>
+        </div>
+
+      </div>
+
+      <!-- PF Contribution Table -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:16px;">PF Contribution Breakdown</h3>
+      <table class="contrib-table">
+        <thead>
+          <tr>
+            <th class="blue-head">Contributor</th>
+            <th class="blue-head">% of Basic + DA</th>
+            <th class="blue-head">Goes To</th>
+            <th class="blue-head">Remarks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Employee</td><td>12%</td><td>EPF Account (full)</td><td>Full 12% goes to PF corpus</td></tr>
+          <tr><td>Employer</td><td>3.67%</td><td>EPF Account</td><td>Balance after EPS allocation</td></tr>
+          <tr><td>Employer</td><td>8.33%</td><td>EPS (Pension Fund)</td><td>Capped at ₹15,000 wage → max ₹1,250/month</td></tr>
+          <tr><td>Employer</td><td>0.50%</td><td>EDLI (Insurance)</td><td>Life insurance premium — no cost to employee</td></tr>
+          <tr><td>Employer</td><td>0.50%</td><td>EPF Admin Charges</td><td>Administration and inspection charges</td></tr>
+        </tbody>
+      </table>
+
+      <!-- PF Eligibility -->
+      <div class="eligibility-box">
+        <h3>Who Is Covered Under EPF?</h3>
+        <div class="eligibility-grid">
+          <div class="elig-item">
+            <span class="elig-dot blue">₹</span>
+            <div><h4>Salary Limit</h4><p>Mandatory for employees with basic wage up to ₹15,000/month. Voluntary for those earning above ₹15,000.</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot blue">🏢</span>
+            <div><h4>Covered Establishments</h4><p>All factories and establishments with 20 or more employees. Voluntary coverage available for smaller establishments.</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot blue">🆔</span>
+            <div><h4>UAN — Universal Account Number</h4><p>Every EPF member gets a lifelong UAN that stays the same even when changing jobs. Link Aadhaar and bank account to UAN for seamless claims.</p></div>
+          </div>
+          <div class="elig-item">
+            <span class="elig-dot blue">👪</span>
+            <div><h4>Nomination</h4><p>Every EPF member must nominate their family members (spouse, children, parents) who will receive the PF and EPS benefits in case of the member's death.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PF Claim Process -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:20px;">How to Claim PF Benefits</h3>
+      <div class="claim-steps">
+        <div class="claim-step">
+          <div class="step-num blue">1</div>
+          <h4>Activate UAN</h4>
+          <p>Activate your UAN on the EPFO member portal at unifiedportal-mem.epfindia.gov.in</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num blue">2</div>
+          <h4>Link KYC</h4>
+          <p>Link Aadhaar, PAN and bank account to your UAN for seamless online claims</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num blue">3</div>
+          <h4>Submit Claim Online</h4>
+          <p>Login to the member portal → Online Services → Claim (Form 31/19/10C/10D) and submit</p>
+        </div>
+        <div class="claim-step">
+          <div class="step-num blue">4</div>
+          <h4>Receive Payment</h4>
+          <p>Amount credited directly to your linked bank account, typically within 3–10 working days</p>
+        </div>
+      </div>
+
+      <div style="background:linear-gradient(135deg,#fff0f7,#e0f4fd);border:1.5px solid #f9c0da;border-radius:16px;padding:32px 36px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:8px;">
+        <div>
+          <h3 style="font-size:1.25rem;font-weight:900;margin-bottom:6px;">Need Help with Compliance &amp; Tax Planning?</h3>
+          <p style="font-size:.9375rem;">Our team handles ESI, PF, GST, and Income Tax compliance — registration, filings, and expert advice.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary" style="white-space:nowrap;">Get in Touch →</a>
+      </div>
+
+    </div><!-- end PF tab -->
+
+
+    <!-- ===== GST BENEFITS TAB ===== -->
+    <div class="tab-content" id="content-gst">
+
+      <div class="scheme-banner pink">
+        <div>
+          <h2>GST — Goods &amp; Services Tax Benefits for Businesses</h2>
+          <p>Being GST-compliant is not just a legal requirement — it unlocks powerful financial advantages for your business. From claiming Input Tax Credit to building credibility with larger buyers, GST registration opens doors across the board.</p>
+        </div>
+        <div class="scheme-badge">
+          <div class="big">6</div>
+          <div class="sm">Key GST Advantages</div>
+        </div>
+      </div>
+
+      <div class="benefit-cards">
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="24" rx="4" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M12 20h16M20 14v12" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Input Tax Credit (ITC)</h3>
+          <p>The biggest advantage of GST registration — you can claim credit for the GST you have paid on business purchases, raw materials, and services. This credit directly offsets your output GST liability, reducing the effective tax you pay.</p>
+          <span class="benefit-highlight">Reduce Tax Outflow</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M13 20l5 5 9-10" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Legal Business Recognition</h3>
+          <p>A GSTIN (GST Identification Number) gives your business a unique legal identity. It signals credibility to customers, suppliers, and banks. Without it, you cannot issue a tax invoice or participate in government tenders.</p>
+          <span class="benefit-highlight">GSTIN — Legal Identity</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M8 32l4-8 6 4 4-10 6 6 4-6" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="6" y="8" width="28" height="22" rx="4" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/></svg>
+          </div>
+          <h3>Interstate Trade &amp; E-Commerce</h3>
+          <p>Only GST-registered businesses can legally sell across state borders (B2B and B2C) and list on e-commerce platforms like Amazon, Flipkart, and Meesho. GST registration removes geographic restrictions on your market.</p>
+          <span class="benefit-highlight">Sell Nationwide</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="8" y="6" width="24" height="28" rx="3" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><line x1="13" y1="14" x2="27" y2="14" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="20" x2="27" y2="20" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="26" x2="20" y2="26" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Composition Scheme Benefits</h3>
+          <p>Small businesses with turnover up to ₹1.5 Crore (₹75 Lakh for some states) can opt for the Composition Scheme — paying a flat low rate of tax (1%–6%) with reduced compliance burden, no ITC, and quarterly returns only.</p>
+          <span class="benefit-highlight">Simplified Tax for Small Business</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 6L6 12v10c0 10 6.5 18.5 14 21 7.5-2.5 14-11 14-21V12z" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M13 20l5 5 9-10" stroke="#e8408c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Elimination of Cascading Taxes</h3>
+          <p>Before GST, businesses paid multiple overlapping taxes (VAT, excise, service tax) on top of each other. GST replaces all these with a single unified tax with ITC at every stage, eliminating the "tax on tax" burden entirely.</p>
+          <span class="benefit-highlight">One Tax, No Cascade</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon pink">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="6" y="18" width="28" height="16" rx="3" stroke="#e8408c" stroke-width="2" fill="rgba(232,64,140,.1)"/><path d="M14 18v-4a6 6 0 0 1 12 0v4" stroke="#e8408c" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="26" r="3" fill="#e8408c"/></svg>
+          </div>
+          <h3>Better Loan &amp; Credit Access</h3>
+          <p>Banks and NBFCs now routinely use GST returns (GSTR-3B and GSTR-1) as proof of business turnover for loan eligibility. GST-filing businesses enjoy better access to working capital loans, business credit, and government schemes.</p>
+          <span class="benefit-highlight">Easier Loan Approvals</span>
+        </div>
+
+      </div>
+
+      <!-- GST Threshold Table -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:16px;">GST Registration Thresholds</h3>
+      <table class="contrib-table">
+        <thead>
+          <tr>
+            <th>Business Type</th>
+            <th>Turnover Threshold</th>
+            <th>States</th>
+            <th>Remarks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Goods Supply</td><td>₹40 Lakh</td><td>Regular states</td><td>Mandatory GST registration above this limit</td></tr>
+          <tr><td>Goods Supply</td><td>₹20 Lakh</td><td>Special category states</td><td>North-East, Uttarakhand, J&amp;K, etc.</td></tr>
+          <tr><td>Service Providers</td><td>₹20 Lakh</td><td>Regular states</td><td>Includes professionals, consultants, agencies</td></tr>
+          <tr><td>Interstate Supply</td><td>Any amount</td><td>All states</td><td>Mandatory regardless of turnover</td></tr>
+          <tr><td>E-Commerce Sellers</td><td>Any amount</td><td>All states</td><td>Mandatory for all platform sellers</td></tr>
+        </tbody>
+      </table>
+
+      <div style="background:linear-gradient(135deg,#fff0f7,#e0f4fd);border:1.5px solid #f9c0da;border-radius:16px;padding:28px 32px;margin-top:8px;">
+        <h3 style="font-size:1.1rem;font-weight:900;margin-bottom:6px;">Need Help with GST Registration or Returns?</h3>
+        <p style="font-size:.9rem;">We handle everything from registration to monthly/quarterly filing, ITC reconciliation, and GST notice replies.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:14px;display:inline-flex;">Talk to Our GST Team →</a>
+      </div>
+
+    </div><!-- end GST tab -->
+
+
+    <!-- ===== INCOME TAX BENEFITS TAB ===== -->
+    <div class="tab-content" id="content-it">
+
+      <div class="scheme-banner blue">
+        <div>
+          <h2>Income Tax — Deductions &amp; Benefits for Individuals &amp; Businesses</h2>
+          <p>The Indian Income Tax Act offers extensive deductions and exemptions that can significantly reduce your tax liability. Smart tax planning — done legally through proper ITR filing — can save thousands every year for individuals, salaried employees, and businesses alike.</p>
+        </div>
+        <div class="scheme-badge blue">
+          <div class="big">8</div>
+          <div class="sm">Key Tax-Saving Sections</div>
+        </div>
+      </div>
+
+      <div class="benefit-cards">
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="14" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M14 20h12M20 14v12" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Section 80C — ₹1.5 Lakh Deduction</h3>
+          <p>The most popular tax-saving section. Investments in EPF, PPF, ELSS, NSC, tax-saving FDs, LIC premiums, tuition fees and principal repayment of home loan all qualify. Combined deduction limit is <strong>₹1,50,000 per year</strong>.</p>
+          <span class="benefit-highlight blue">Save up to ₹46,800 in tax</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="4" y="10" width="32" height="24" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M12 18h16M20 14v8" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><rect x="8" y="6" width="8" height="6" rx="2" stroke="#4db8e8" stroke-width="1.5"/><rect x="24" y="6" width="8" height="6" rx="2" stroke="#4db8e8" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Section 80D — Health Insurance Premium</h3>
+          <p>Deduction for medical insurance premiums: <strong>₹25,000</strong> for self/family and an additional <strong>₹25,000–₹50,000</strong> for parents (₹50,000 if parents are senior citizens). Also covers preventive health check-ups (₹5,000).</p>
+          <span class="benefit-highlight blue">Up to ₹75,000 deduction</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 4C12 4 6 10 6 18s6 14 14 14 14-6 14-14S28 4 20 4z" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M20 14v6l4 2" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>HRA Exemption (Salaried)</h3>
+          <p>If you live in a rented house and receive House Rent Allowance from your employer, the HRA component of your salary is partially or fully exempt from tax. Exemption is the <strong>least of</strong>: actual HRA, 50%/40% of salary, or rent paid minus 10% of salary.</p>
+          <span class="benefit-highlight blue">Rent-based Tax Exemption</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M10 30c0-5 4.5-9 10-9s10 4 10 9" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="14" r="5" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M28 16l8 8M36 16l-8 8" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Section 80CCD(1B) — NPS Extra ₹50,000</h3>
+          <p>Over and above the ₹1.5 lakh 80C limit, an <strong>additional ₹50,000</strong> deduction is available for contributions to the National Pension System (NPS) under Section 80CCD(1B). This reduces taxable income by up to ₹2 lakh total.</p>
+          <span class="benefit-highlight blue">Extra ₹50,000 beyond 80C</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="6" y="8" width="28" height="22" rx="4" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M12 22l4 4 12-12" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Section 24(b) — Home Loan Interest</h3>
+          <p>Interest paid on a home loan is deductible under Section 24(b) — up to <strong>₹2 lakh per year</strong> for a self-occupied property. For let-out properties, the entire interest paid is deductible (no upper limit), subject to overall loss set-off rules.</p>
+          <span class="benefit-highlight blue">Up to ₹2L interest deduction</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><rect x="8" y="6" width="24" height="28" rx="3" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><line x1="13" y1="14" x2="27" y2="14" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="20" x2="27" y2="20" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/><line x1="13" y1="26" x2="20" y2="26" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Standard Deduction (Salaried / Pensioners)</h3>
+          <p>Salaried employees and pensioners automatically get a <strong>standard deduction of ₹75,000</strong> (increased in Budget 2024) from their gross salary income. No proof is required — it's a flat deduction claimed while filing ITR.</p>
+          <span class="benefit-highlight blue">₹75,000 Flat Deduction</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 4L6 10v10c0 10 6.5 18.5 14 21 7.5-2.5 14-11 14-21V10z" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M14 20l4 4 8-8" stroke="#4db8e8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Section 87A — Tax Rebate</h3>
+          <p>Individuals with taxable income up to <strong>₹5 lakh</strong> (old regime) or <strong>₹7 lakh</strong> (new regime) are entitled to a full tax rebate under Section 87A — meaning zero tax payable. This makes the new regime very attractive for lower income groups.</p>
+          <span class="benefit-highlight blue">Zero Tax up to ₹7L (New Regime)</span>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon blue">
+            <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><circle cx="14" cy="12" r="5" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><circle cx="26" cy="12" r="5" stroke="#4db8e8" stroke-width="2" fill="rgba(77,184,232,.1)"/><path d="M4 32c0-5 4.5-9 10-9M22 23c5.5 0 10 4 10 9" stroke="#4db8e8" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Sections 80E, 80G, 80TTA &amp; More</h3>
+          <p><strong>80E:</strong> Full deduction on education loan interest (no limit, 8 years). <strong>80G:</strong> 50%–100% deduction on donations to approved charities. <strong>80TTA:</strong> ₹10,000 on savings bank interest. <strong>80TTB:</strong> ₹50,000 for senior citizens on interest income.</p>
+          <span class="benefit-highlight blue">Multiple Specialized Deductions</span>
+        </div>
+
+      </div>
+
+      <!-- Old vs New Regime Table -->
+      <h3 style="font-size:1.2rem;font-weight:800;margin-bottom:16px;">Old Regime vs New Regime — Quick Comparison</h3>
+      <table class="contrib-table">
+        <thead>
+          <tr>
+            <th class="blue-head">Feature</th>
+            <th class="blue-head">Old Tax Regime</th>
+            <th class="blue-head">New Tax Regime</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Tax Slabs</td><td>Higher rates (5%, 20%, 30%)</td><td>Lower rates (5%, 10%, 15%, 20%, 30%)</td></tr>
+          <tr><td>Standard Deduction</td><td>₹50,000</td><td>₹75,000</td></tr>
+          <tr><td>Section 80C</td><td>Available (₹1.5L)</td><td>Not available</td></tr>
+          <tr><td>HRA Exemption</td><td>Available</td><td>Not available</td></tr>
+          <tr><td>Home Loan Interest 24(b)</td><td>Available (₹2L)</td><td>Not available</td></tr>
+          <tr><td>Best for</td><td>Those with high investments/deductions</td><td>Those with fewer investments</td></tr>
+          <tr><td>Rebate (87A)</td><td>Up to ₹5L income → zero tax</td><td>Up to ₹7L income → zero tax</td></tr>
+        </tbody>
+      </table>
+
+      <div style="background:linear-gradient(135deg,#e0f4fd,#f0f9ff);border:1.5px solid #bae6fd;border-radius:16px;padding:28px 32px;margin-top:8px;">
+        <h3 style="font-size:1.1rem;font-weight:900;margin-bottom:6px;">Not Sure Which Regime Saves You More?</h3>
+        <p style="font-size:.9rem;">Our tax team will calculate your tax liability under both regimes and recommend the most beneficial option for your situation.</p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:14px;display:inline-flex;">Get a Free Tax Consultation →</a>
+      </div>
+
+    </div><!-- end IT tab -->
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-name">Gems Clip Audit Services</span>
+        
+        <p>Your trusted partner for ESI, PF, GST, payroll and accounting compliance.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="benefits.html">Benefits</a></li>
+          <li><a href="downloads.html">Downloads</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://www.youtube.com/@gemsclipaudit" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul class="footer-links">
+          <li><a href="services.html#esi">ESI Compliance</a></li>
+          <li><a href="services.html#pf">PF Compliance</a></li>
+          <li><a href="services.html#payroll">Payroll Services</a></li>
+          <li><a href="services.html#gst">GST Compliance</a></li>
+          <li><a href="services.html#it">Income Tax Compliance</a></li>
+          <li><a href="services.html#accounting">Accounting</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><span>📍</span><span>Gems Clip Audit Services<br /># 94A, East Colony,<br />KS Bungalow Street,<br />New Pallipalayam Road,<br />Komarapalayam — 638183<br />Namakkal District</span></li>
+          <li><span>📞</span><span><a href="tel:+919363015156" style="color:rgba(255,255,255,.65);">+91 93630 15156</a></span></li>
+          <li><span>📱</span><span><a href="tel:+919092927890" style="color:rgba(255,255,255,.65);">+91 90929 27890</a></span></li>
+          <li><span>✉️</span><span><a href="mailto:gemsclip@outlook.com" style="color:rgba(255,255,255,.65);">gemsclip@outlook.com</a></span></li>
+          <li><span>🕐</span><span>Mon–Sat: 10:00 AM – 6:00 PM &nbsp;|&nbsp; Sun: Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Gems Clip Audit Services. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  function switchTab(name) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    document.getElementById('tab-' + name).classList.add('active');
+    document.getElementById('content-' + name).classList.add('active');
+  }
+</script>
+</body>
+</html>

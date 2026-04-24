@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Gems Clip Audit Services</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script>(function(){var t=localStorage.getItem("gcTheme")||"light";document.documentElement.setAttribute("data-theme",t);})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<div class="login-page" id="loginPage">
+  <div class="login-card" id="loginCard">
+
+    <div class="login-logo">
+      <img src="assets/logo.png" alt="Gems Clip Logo" style="height:100px;width:auto;margin:0 auto 14px;display:block;" />
+      <h1>Gems Clip Audit Services</h1>
+      <p>Secure Portal Access</p>
+    </div>
+
+    <!-- Login type tabs -->
+    <div class="login-type-tabs">
+      <button class="login-type-btn active" onclick="switchLoginType('employee')" id="tab-employee">
+        👥 Gems Clip Team
+      </button>
+      <button class="login-type-btn" onclick="switchLoginType('client')" id="tab-client">
+        🏢 Client
+      </button>
+    </div>
+
+    <!-- Employee Login Form -->
+    <div id="form-employee" class="login-form">
+      <div class="form-group">
+        <label for="emp-email">Team Member ID / Email</label>
+        <input type="text" id="emp-email" placeholder="employee@gemsclip.com" autocomplete="username" />
+      </div>
+      <div class="form-group">
+        <label for="emp-password">Password</label>
+        <input type="password" id="emp-password" placeholder="Enter your password" autocomplete="current-password" />
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;font-size:.85rem;">
+        <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:500;color:var(--text);">
+          <input type="checkbox" style="width:auto;" /> Remember me
+        </label>
+        <a href="#" style="color:var(--brand);font-weight:600;">Forgot password?</a>
+      </div>
+      <button class="login-submit" onclick="handleLogin('employee')">Sign In as Team Member</button>
+    </div>
+
+    <!-- Client Login Form -->
+    <div id="form-client" class="login-form" style="display:none;">
+      <div class="form-group">
+        <label for="cli-email">Client ID / Email</label>
+        <input type="text" id="cli-email" placeholder="yourcompany@email.com" autocomplete="username" />
+      </div>
+      <div class="form-group">
+        <label for="cli-password">Password</label>
+        <input type="password" id="cli-password" placeholder="Enter your password" autocomplete="current-password" />
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:18px;font-size:.85rem;">
+        <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:500;color:var(--text);">
+          <input type="checkbox" style="width:auto;" /> Remember me
+        </label>
+        <a href="#" style="color:var(--brand);font-weight:600;">Forgot password?</a>
+      </div>
+      <button class="login-submit" onclick="handleLogin('client')">Sign In as Client</button>
+    </div>
+
+    <div id="login-message" style="display:none;margin-top:16px;padding:12px 16px;border-radius:8px;font-size:.9rem;font-weight:600;text-align:center;"></div>
+
+    <div class="login-back">
+      <a href="index.html">← Back to Website</a>
+    </div>
+
+    <!-- Theme toggle at bottom -->
+    <div style="text-align:center;margin-top:20px;">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" style="margin:0 auto;">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script>
+  function switchLoginType(type) {
+    document.getElementById('tab-employee').classList.toggle('active', type === 'employee');
+    document.getElementById('tab-client').classList.toggle('active', type === 'client');
+    document.getElementById('form-employee').style.display = type === 'employee' ? 'block' : 'none';
+    document.getElementById('form-client').style.display   = type === 'client'   ? 'block' : 'none';
+    document.getElementById('login-message').style.display = 'none';
+
+    const page = document.getElementById('loginPage');
+    const card = document.getElementById('loginCard');
+
+    if (type === 'employee') {
+      page.style.background = 'linear-gradient(135deg, #fff0f7 0%, #fce8f3 50%, #ffd6ec 100%)';
+      card.style.borderTop  = '4px solid #e8408c';
+      card.style.boxShadow  = '0 20px 60px rgba(232,64,140,.2)';
+    } else {
+      page.style.background = 'linear-gradient(135deg, #e0f4fd 0%, #d0ecfa 50%, #bae6fd 100%)';
+      card.style.borderTop  = '4px solid #4db8e8';
+      card.style.boxShadow  = '0 20px 60px rgba(77,184,232,.2)';
+    }
+  }
+  // Set initial state
+  switchLoginType('employee');
+
+  function handleLogin(type) {
+    const msg = document.getElementById('login-message');
+    msg.style.display = 'block';
+    if (type === 'employee') {
+      msg.style.background = '#fff0f7';
+      msg.style.color = '#c42d74';
+      msg.style.border = '1px solid #f9c0da';
+    } else {
+      msg.style.background = '#e0f4fd';
+      msg.style.color = '#0ea5e9';
+      msg.style.border = '1px solid #bae6fd';
+    }
+    msg.textContent = 'This portal is coming soon. Please contact us at gemsclip@outlook.com or call +91 93630 15156 for assistance.';
+  }
+</script>
+</body>
+</html>
